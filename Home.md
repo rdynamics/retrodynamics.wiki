@@ -1,0 +1,1 @@
+Retro Dynamics is a project to build a component-based game engine in pure (ish?) C.
